@@ -1,0 +1,23 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: go-yrqkelyj-gitops
+  description: This is GitOps manifest for go-yrqkelyj   
+  links:
+    - url: https://www.redhat.com/en/solutions/trusted-software-supply-chain
+      title: Trusted Secure Supply Chain 
+      icon: dashboard
+      type: admin-dashboard
+  annotations:    
+    argocd/app-selector: tssc/gitops=go-yrqkelyj
+    backstage.io/kubernetes-id: go-yrqkelyj 
+    backstage.io/techdocs-ref: dir:.
+    dev.azure.com/project-repo: chetna14manku-org/go-yrqkelyj-gitops
+    dev.azure.com/project: shared-public
+    dev.azure.com/build-definition: chetna14manku-org.go-yrqkelyj-gitops
+spec:
+  type: gitops
+  owner: user:guest 
+  lifecycle: experimental
+  dependsOn:
+    - component:go-yrqkelyj
